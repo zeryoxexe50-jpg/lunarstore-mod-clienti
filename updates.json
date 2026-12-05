@@ -24,12 +24,14 @@
     "date": "2026-12-05T15:26:16.825Z"
   },
   "qluxc": {
-    "version": "1.3.1",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/qluxc/QluxMod-1.3.1.jar.bin",
-    "sha256": "012f8ed377cf198cfba3ae37982f2b975d666750b44178ec4a2e658d23ce25bb",
+    "version": "1.3.2",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/qluxc/QluxMod-1.3.2.jar.bin",
+    "sha256": "607702b670a52f88e115b1e674904efa12a969c9416c5e5affe1097e93a46afc",
     "enc": true,
     "pc": true,
     "changes": [
+      "Fix: niente piu' crash quando apri la sezione Blocks del menu sui server",
+      "Fix: niente piu' crash 'Already building' (protezione anti-crash grafica)",
       "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
       "Cappelli buffi nuovi: Uovo fritto, Cono stradale, Cappello da chef, Pentola e Buccia di banana",
       "Inspect con V rifatto: 4 animazioni fluide che non escono piu' dallo schermo",
@@ -45,6 +47,6 @@
       "Le armi girano a ogni colpo",
       "HUD olografico nuovo"
     ],
-    "date": "2026-12-05T15:25:56.914Z"
+    "date": "2026-12-05T15:52:06.807Z"
   }
 }
