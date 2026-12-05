@@ -22,12 +22,14 @@
     "date": "2026-12-05T15:01:41.995Z"
   },
   "qluxc": {
-    "version": "1.3.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/qluxc/QluxMod-1.3.0.jar.bin",
-    "sha256": "e356d2da66dfa5256ed3b769417b86e6138c5f213ff01c9c27c615969bdc32e3",
+    "version": "1.3.1",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/qluxc/QluxMod-1.3.1.jar.bin",
+    "sha256": "012f8ed377cf198cfba3ae37982f2b975d666750b44178ec4a2e658d23ce25bb",
     "enc": true,
     "pc": true,
     "changes": [
+      "Pet buffi nuovi: Toast, Papera di gomma con gli occhiali, Pizza, Ciambella, Re Patata e Calzino",
+      "Cappelli buffi nuovi: Uovo fritto, Cono stradale, Cappello da chef, Pentola e Buccia di banana",
       "Inspect con V rifatto: 4 animazioni fluide che non escono piu' dallo schermo",
       "Colore delle armi personalizzabile: Weapons > Colors (Custom o Rainbow)",
       "L'arma in mano respira e si muove sempre",
@@ -41,6 +43,6 @@
       "Le armi girano a ogni colpo",
       "HUD olografico nuovo"
     ],
-    "date": "2026-12-05T15:01:59.563Z"
+    "date": "2026-12-05T15:25:56.914Z"
   }
 }
