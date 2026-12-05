@@ -20,5 +20,27 @@
       "HUD lunare con lune e stelle"
     ],
     "date": "2026-12-05T15:01:41.995Z"
+  },
+  "qluxc": {
+    "version": "1.3.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/qluxc/QluxMod-1.3.0.jar.bin",
+    "sha256": "e356d2da66dfa5256ed3b769417b86e6138c5f213ff01c9c27c615969bdc32e3",
+    "enc": true,
+    "pc": true,
+    "changes": [
+      "Inspect con V rifatto: 4 animazioni fluide che non escono piu' dallo schermo",
+      "Colore delle armi personalizzabile: Weapons > Colors (Custom o Rainbow)",
+      "L'arma in mano respira e si muove sempre",
+      "Aggiornamenti automatici protetti: il file e' criptato e funziona solo con la tua key o licenza",
+      "100 armi UNICHE per tipo: niente piu' copie ricolorate",
+      "Nuove spade giapponesi (katana, tachi, wakizashi, nodachi, ninjato)",
+      "Kunai, tanto, karambit, coltelli a farfalla e sai",
+      "Spade laser che si accendono e ronzano, motoseghe con la catena che gira",
+      "Pet, cappelli e ali con accessori diversi uno per uno",
+      "Mirini unici e animati",
+      "Le armi girano a ogni colpo",
+      "HUD olografico nuovo"
+    ],
+    "date": "2026-12-05T15:01:59.563Z"
   }
 }
