@@ -1,11 +1,14 @@
 {
   "lunar": {
-    "version": "3.2.3",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/lunar/LunarShopMod-3.2.3.jar.bin",
-    "sha256": "14a74a069acf616432f4e261ae1bbc462c8f34efee4d061e1e594760251ea807",
+    "version": "3.2.4",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/lunar/LunarShopMod-3.2.4.jar.bin",
+    "sha256": "20b46644382c72b1de56a42043ef6ae6ea0e61a79ef0af57039e997dfbd104b1",
     "enc": true,
     "pc": true,
+    "tipo": "fix",
+    "nuove": 1,
     "changes": [
+      "Sicurezza: licenze piu' protette: l'owner puo' cambiare la chiave delle licenze e bloccare quelle passate ad altri",
       "Fix: le impostazioni vecchie o rovinate si riparano da sole (niente piu' crash da stili che non esistono)",
       "Fix: i blocchi di lusso non disturbano piu' il caricamento del mondo (niente crash sui server)",
       "Fix: aggiornamento automatico piu' sicuro",
@@ -26,7 +29,7 @@
       "Le armi girano a ogni colpo",
       "HUD lunare con lune e stelle"
     ],
-    "date": "2026-12-05T17:21:42.897Z"
+    "date": "2026-12-12T10:24:32.760Z"
   },
   "qluxc": {
     "version": "1.3.3",
