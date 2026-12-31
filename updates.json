@@ -49,5 +49,27 @@
       "HUD olografico nuovo"
     ],
     "date": "2026-12-05T17:21:11.670Z"
+  },
+  "lunar-legacy": {
+    "version": "4.0.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/lunar-legacy/ZelunorVisual-LegacyFabric-4.0.0.jar.bin",
+    "sha256": "1ead4d00ed982f8715d81670eb105d14fdd029b558a4e2b5dcfd2a2c3e0ceb39",
+    "enc": true,
+    "pc": true,
+    "tipo": "patch",
+    "nuove": 10,
+    "changes": [
+      "LunarStore Visual ora si chiama ZELUNOR VISUAL: nome, logo e menu nuovi (la tua licenza resta valida)",
+      "ARSENALE ZELUNOR: 21 armi nuove e uniche con l'energia che brilla anche al buio (rune, lava, fulmini, galassia, ghiaccio...)",
+      "Ogni arma in HD e Pixelated (anche i pixel brillano), visore 3D nel menu, finiture, manici, colore energia e grandezza",
+      "HUD nuovo ZELUNOR HALO: logo in alto a sinistra con l'alone e il video del logo dietro, reagisce a colpi, combo, kill e CPS",
+      "6 cieli realistici HD (giorno, tramonto, notte stellata, aurora, tempesta, alba lunare) e tutti i cieli con nomi nuovi",
+      "Texture pack integrati e personalizzabili: Notte Zelunor, Cristallo, Neon PvP, Luna di Sangue",
+      "Skin Mistiche: 6 personaggi 3D originali al posto del tuo giocatore (occhi e segni che brillano)",
+      "Luce e Colori: look pronti, saturazione, contrasto, vibranza con anteprima prima/dopo; sistemato anche il Motion Blur",
+      "Intro animata, menu principale e di pausa nuovi col video del logo",
+      "Ora anche per Fabric 1.8.9: versione OneClient e versione Legacy Fabric (SKLauncher, MultiMC...)"
+    ],
+    "date": "2026-12-31T17:26:42.801Z"
   }
 }
