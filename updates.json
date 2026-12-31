@@ -67,25 +67,22 @@
     "date": "2026-12-31T19:28:55.358Z"
   },
   "lunar-fabric": {
-    "version": "4.0.0",
-    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/lunar-fabric/ZelunorVisual-OneClient-4.0.0.jar.bin",
-    "sha256": "24449d21127d0540838942d1f0dfeaff7fa4d86b07914c201871ab80932dfb21",
+    "version": "4.1.0",
+    "url": "https://raw.githubusercontent.com/zeryoxexe50-jpg/lunarstore-mod-clienti/main/mods/lunar-fabric/ZelunorVisual-OneClient-4.1.0.jar.bin",
+    "sha256": "59c288522bec1737dbbd10ade71e663fe7c2601294ab19c48300b5541edace12",
     "enc": true,
     "pc": true,
     "tipo": "patch",
-    "nuove": 10,
+    "nuove": 7,
     "changes": [
-      "LunarStore Visual ora si chiama ZELUNOR VISUAL: nome, logo e menu nuovi (la tua licenza resta valida)",
-      "ARSENALE ZELUNOR: 21 armi nuove e uniche con l'energia che brilla anche al buio (rune, lava, fulmini, galassia, ghiaccio...)",
-      "Ogni arma in HD e Pixelated (anche i pixel brillano), visore 3D nel menu, finiture, manici, colore energia e grandezza",
-      "HUD nuovo ZELUNOR HALO: logo in alto a sinistra con l'alone e il video del logo dietro, reagisce a colpi, combo, kill e CPS",
-      "6 cieli realistici HD (giorno, tramonto, notte stellata, aurora, tempesta, alba lunare) e tutti i cieli con nomi nuovi",
-      "Texture pack integrati e personalizzabili: Notte Zelunor, Cristallo, Neon PvP, Luna di Sangue",
-      "Skin Mistiche: 6 personaggi 3D originali al posto del tuo giocatore (occhi e segni che brillano)",
-      "Luce e Colori: look pronti, saturazione, contrasto, vibranza con anteprima prima/dopo; sistemato anche il Motion Blur",
-      "Intro animata, menu principale e di pausa nuovi col video del logo",
-      "Ora anche per Fabric 1.8.9: versione OneClient e versione Legacy Fabric (SKLauncher, MultiMC...)"
+      "Intro nuova: solo il finale del logo, disegnato nitido a qualsiasi risoluzione (anche 4K)",
+      "Menu principale rifatto: logo ZELUNOR VISUAL a sinistra, menu di vetro a destra con icone",
+      "Menu di pausa nuovo, piu' pulito, con il logo Zelunor",
+      "Logo Zelunor in alta definizione ovunque (HUD, menu, intro), senza bordi seghettati",
+      "Scritte piu' nitide sui monitor grandi (font ad alta risoluzione)",
+      "La scritta nel cielo ora e' il logo Zelunor nei colori lilla e viola (niente piu' verde)",
+      "Lo sfondo del logo dietro HUD e menu non e' piu' sgranato"
     ],
-    "date": "2026-12-31T17:27:05.948Z"
+    "date": "2026-12-31T19:29:17.439Z"
   }
 }
